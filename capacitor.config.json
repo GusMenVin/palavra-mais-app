@@ -1,0 +1,8 @@
+{
+  "appId": "com.palavramais.app",
+  "appName": "Palavra +",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#F2F2F7"
+  }
+}
